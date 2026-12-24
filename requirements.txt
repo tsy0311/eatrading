@@ -28,3 +28,6 @@ matplotlib>=3.5.0
 # MT5 Connection (optional - for live data)
 # MetaTrader5>=5.0.0
 
+
+# Transitive via matplotlib; floor set to clear known advisories
+pillow>=13.0.0

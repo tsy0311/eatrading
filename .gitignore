@@ -39,3 +39,11 @@ Thumbs.db
 
 # Logs
 *.log
+
+# Local secrets and third-party vendored code (never commit)
+.env
+.env.*
+!.env.example
+testing/
+*.ex4
+*.ex5
